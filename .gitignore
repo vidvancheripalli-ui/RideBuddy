@@ -1,0 +1,21 @@
+@"
+# Secrets & Environment
+.env
+*.env
+
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local Uploaded Media
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
